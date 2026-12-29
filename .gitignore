@@ -1,2 +1,7 @@
 site/
 .DS_Store
+docs/summary.md
+docs/tester-rules.md
+docs/rules.md
+docs/downloads/
+design/

@@ -3,6 +3,8 @@ on:
   push:
     branches: [master]
   workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * *"
 permissions:
   contents: read
   pages: write
@@ -15,6 +17,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - run: |
+          git clone --depth 1 --filter=blob:none --sparse https://codeberg.org/alexarnon/1892CT.git design
+          git -C design sparse-checkout set resources/docs
+          ./link-docs.sh design
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
