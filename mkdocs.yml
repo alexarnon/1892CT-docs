@@ -1,0 +1,34 @@
+site_name: 1892CT (Colonial Times)
+site_url: https://alexarnon.github.io/1892CT-docs/
+repo_url: https://github.com/alexarnon/1892CT-docs
+edit_uri: ""
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.top
+    - toc.follow
+    - search.highlight
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+  - attr_list
+  - admonition
+  - pymdownx.superfences
+  - pymdownx.tilde
+nav:
+  - Home: index.md
+  - Tester rules: tester-rules.md
+  - Full rules: rules.md
