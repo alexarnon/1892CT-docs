@@ -220,7 +220,8 @@ SR with the "Single Loan Round before SR+AR loop" optional rule) → **OR × 2**
 
 ## Map
 
-Rendered pages: [Map](map.html) and [Tiles](tiles.html).
+* [Map](https://shambolica.net/map/1892CT)
+* [Tiles](https://shambolica.net/tiles/1892CT/all)
 
 About 90 land hexes:
 
