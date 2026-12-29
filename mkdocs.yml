@@ -30,5 +30,8 @@ markdown_extensions:
   - pymdownx.tilde
 nav:
   - Home: index.md
+  - Summary: summary.md
   - Tester rules: tester-rules.md
   - Full rules: rules.md
+  - Map: map.html
+  - Tiles: tiles.html

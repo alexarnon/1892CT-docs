@@ -32,14 +32,14 @@ Items marked (Δ) differ from the earlier rules draft and follow the online impl
 
 | Name | Color | Timing | Investor | Start | Destinations |
 | :---- | :---- | :---- | :---- | :---- | :---- |
-| Egyptian National Railways (ENR) | Red | Yellow | British/Khedive | Alexandria | Cairo Suez |
-| Damascus-Hama Railway (DHR) | Blue | Yellow | French | Damascus | Aleppo Homs |
-| Jaffa-Jerusalem Railway (JJR) | Yellow | Yellow | French/Ottoman | Jaffa | El Arish Jerusalem |
-| Eastern Railway (ER) | Brown | Green | Ottoman Military | Alexandretta | Aqaba Maan |
-| Tripoli-Saida Line (TSL) | Purple | Green | French (Societe Ottomane) | Tripoli | Aleppo Beirut |
-| Hejaz Railway (HJZ) | Green | Brown | Syrian-Ottoman/French | Damascus | Amman Medina |
-| Jezreel Valley Railway (JVR) | Orange | Brown | Syrian-Ottoman/French | Haifa | Deraa Jerusalem |
-| Palestine Railways (PR) | Black | Grey | British Mandate Govt. | Haifa | Jaffa Port Sayid |
+| Egyptian National Railways (ENR) | Red | Yellow | British/Khedive | Alexandria | Cairo<br/> Suez |
+| Damascus-Hama Railway (DHR) | Blue | Yellow | French | Damascus | Aleppo<br/> Homs |
+| Jaffa-Jerusalem Railway (JJR) | Yellow | Yellow | French/Ottoman | Jaffa | El Arish<br/> Jerusalem |
+| Eastern Railway (ER) | Brown | Green | Ottoman Military | Alexandretta | Aqaba<br/> Maan |
+| Tripoli-Saida Line (TSL) | Purple | Green | French (Societe Ottomane) | Tripoli | Aleppo<br/> Beirut |
+| Hejaz Railway (HJZ) | Green | Brown | Syrian-Ottoman/French | Damascus | Amman<br/> Medina |
+| Jezreel Valley Railway (JVR) | Orange | Brown | Syrian-Ottoman/French | Haifa | Deraa<br/> Jerusalem |
+| Palestine Railways (PR) | Black | Grey | British Mandate Govt. | Haifa | Jaffa<br/> Port Sayid |
 
 ### Privates
 
