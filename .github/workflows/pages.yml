@@ -17,8 +17,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          git clone --depth 1 --filter=blob:none --sparse https://codeberg.org/alexarnon/1892CT.git design
+      - name: Fetch design docs over SSH
+        env:
+          CODEBERG_SSH_KEY: ${{ secrets.CODEBERG_SSH_KEY }}
+          CODEBERG_KNOWN_HOSTS: ${{ vars.CODEBERG_KNOWN_HOSTS }}
+        run: |
+          : "${CODEBERG_SSH_KEY:?Set the CODEBERG_SSH_KEY Actions secret}"
+          : "${CODEBERG_KNOWN_HOSTS:?Set the CODEBERG_KNOWN_HOSTS Actions variable}"
+          umask 077
+          ssh_dir=$(mktemp -d)
+          trap 'rm -rf -- "$ssh_dir"' EXIT
+          printf '%s\n' "$CODEBERG_SSH_KEY" > "$ssh_dir/key"
+          printf '%s\n' "$CODEBERG_KNOWN_HOSTS" > "$ssh_dir/known_hosts"
+          unset CODEBERG_SSH_KEY
+          export GIT_SSH_COMMAND="ssh -i \"$ssh_dir/key\" -o IdentitiesOnly=yes -o BatchMode=yes -o StrictHostKeyChecking=yes -o UserKnownHostsFile=\"$ssh_dir/known_hosts\""
+          git clone --depth 1 --filter=blob:none --sparse git@codeberg.org:alexarnon/1892CT.git design
           git -C design sparse-checkout set resources/docs
           ./link-docs.sh design
       - uses: actions/setup-python@v5
