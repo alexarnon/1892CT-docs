@@ -7,7 +7,7 @@
 
 | Document | Web | PDF |
 | --- | --- | --- |
-| Game summary: components, trains, phases, rounds and key mechanics | [Read](summary.md) | |
+| Game summary: components, trains, phases, rounds and key mechanics | [Read](summary.md) | [Download](downloads/GAME_SUMMARY.pdf) |
 | Condensed tester rules: the rules as implemented online, with the changes per prototype | [Read](tester-rules.md) | [Download](downloads/1892CT_TESTER_RULES.pdf) |
 | Full rules draft | [Read](rules.md) | [Download](downloads/1892CT_RULES.pdf) |
 

@@ -13,4 +13,5 @@ This repo holds only the site shell: `mkdocs.yml`, `docs/index.md`, the workflow
 
 1. Link the documents from a local design repo checkout: `./link-docs.sh [path to 1892CT]` (default `../1892CT`).
 2. Preview: `pip install -r requirements.txt && mkdocs serve`, then open http://127.0.0.1:8000/1892CT-docs/.
-3. After changing documents in the design repo and pushing it, run the Publish workflow to refresh the site.
+3. For a release, update the full rules, tester rules and summary in the design repo. Regenerate all three PDFs
+   and push them with the Markdown. Run the Publish workflow to refresh the site.
